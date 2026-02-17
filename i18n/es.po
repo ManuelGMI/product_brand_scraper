@@ -1,0 +1,409 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * product_brand_scraper
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-13 20:39+0000\n"
+"PO-Revision-Date: 2026-02-13 20:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid ""
+"<b>Successfully synchronized with %(brand)s Shop</b><br/>Data retrieved "
+"from: <a href='%(url)s' target='_blank'>Product "
+"Page</a><br/><br/><b>Details:</b><ul><li><b>Image:</b> "
+"%(image_status)s</li><li><b>Description:</b> %(description)s</li></ul>"
+msgstr ""
+"<b>Sincronización exitosa con la tienda %(brand)s</b><br/>Datos obtenidos "
+"de: <a href='%(url)s' target='_blank'>Página del "
+"producto</a><br/><br/><b>Detalles:</b><ul><li><b>Imagen:</b> "
+"%(image_status)s</li><li><b>Descripción:</b> %(description)s</li></ul>"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "AB image URL missing."
+msgstr "Falta la URL de la imagen de AB."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "AB product schema not found."
+msgstr "No se encontró el esquema del producto AB."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Balluff JSON schema not found."
+msgstr "No se encontró el esquema JSON de Balluff."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Balluff image URL missing."
+msgstr "Falta la URL de la imagen de Balluff."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Banner product image not found."
+msgstr "No se encontró la imagen del producto Banner."
+
+#. module: product_brand_scraper
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_product__depth
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_template__depth
+msgid "Depth"
+msgstr "Profundidad"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to download Festo image: %s"
+msgstr "Error al descargar la imagen de Festo: %s"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to download Festo product image. Status: %s"
+msgstr "Error al descargar la imagen del producto Festo. Estado: %s"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to download product image."
+msgstr "Error al descargar la imagen del producto."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch AB product page."
+msgstr "No se pudo obtener la página del producto AB."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch Balluff page."
+msgstr "No se pudo obtener la página de Balluff."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch Banner page."
+msgstr "No se pudo obtener la página de Banner."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch FESTO page. Status: %s"
+msgstr "No se pudo obtener la página de FESTO. Estado: %s"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch IFM product page."
+msgstr "No se pudo obtener la página del producto IFM."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch Mitsubishi page."
+msgstr "No se pudo obtener la página de Mitsubishi."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch Pilz page."
+msgstr "No se pudo obtener la página de Pilz."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch SICK data from API."
+msgstr "No se pudieron obtener datos de SICK desde la API."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch Siemens product data."
+msgstr "Error al obtener los datos de producto de Siemens."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Failed to fetch TURCK page."
+msgstr "No se pudo obtener la página de TURCK."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Festo product image not found."
+msgstr "No se encontró la imagen del producto Festo."
+
+#. module: product_brand_scraper
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_product__height
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_template__height
+msgid "Height"
+msgstr "Altura"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "IFM JSON-LD schema not found."
+msgstr "No se encontró el esquema JSON-LD de IFM."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "IFM image URL not found."
+msgstr "No se encontró la URL de la imagen de IFM."
+
+#. module: product_brand_scraper
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_product__image_url
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_template__image_url
+msgid "Image Url"
+msgstr "URL de la imagen"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Image not found."
+msgstr "Imagen no encontrada."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Image src missing."
+msgstr "Falta el origen (src) de la imagen."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Invalid JSON response from SICK API."
+msgstr "Respuesta JSON no válida desde la API de SICK."
+
+#. module: product_brand_scraper
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_product__last_scrapped_date
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_template__last_scrapped_date
+msgid "Last scraped on"
+msgstr "Última extracción el"
+
+#. module: product_brand_scraper
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_product__length
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_template__length
+msgid "Length"
+msgstr "Longitud"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Mitsubishi schema not found."
+msgstr "No se encontró el esquema de Mitsubishi."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "No Siemens product found."
+msgstr "No se encontró ningún producto de Siemens."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "No valid URL found."
+msgstr "No se encontró una URL válida."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Not found"
+msgstr "No encontrado"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Pilz product image not found."
+msgstr "No se encontró la imagen del producto Pilz."
+
+#. module: product_brand_scraper
+#: model:ir.model,name:product_brand_scraper.model_product_template
+msgid "Product"
+msgstr "Producto"
+
+#. module: product_brand_scraper
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_product__source_url
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_template__source_url
+msgid "Product Page URL"
+msgstr "URL de la página del producto"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Product code is missing."
+msgstr "Falta el código del producto."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Product code missing."
+msgstr "Falta el código del producto."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Product not found in SICK API."
+msgstr "Producto no encontrado en la API de SICK."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Reference code is missing."
+msgstr "Falta el código de referencia."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "SICK product image not found in API response."
+msgstr "No se encontró la imagen del producto SICK en la respuesta de la API."
+
+#. module: product_brand_scraper
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_product__scrapped
+#: model:ir.model.fields,field_description:product_brand_scraper.field_product_template__scrapped
+msgid "Scrapped"
+msgstr "Extraído"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_ab_data_action
+msgid "Sync from Allen Bradley"
+msgstr "Sincronizar desde Allen Bradley"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_balluf_image_url_action
+msgid "Sync from Balluff"
+msgstr "Sincronizar desde Balluff"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_banner_image_url_action
+msgid "Sync from Banner Engineering"
+msgstr "Sincronizar desde Banner Engineering"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_festo_image_url_action
+msgid "Sync from Festo"
+msgstr "Sincronizar desde Festo"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_ifm_image_url_action
+msgid "Sync from IFM"
+msgstr "Sincronizar desde IFM"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_mitsubishi_data_action
+msgid "Sync from Mitsubishi"
+msgstr "Sincronizar desde Mitsubishi"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_pilz_image_url_action
+msgid "Sync from Pilz"
+msgstr "Sincronizar desde Pilz"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_sick_image_url_action
+msgid "Sync from Sick"
+msgstr "Sincronizar desde Sick"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_simens_image_url_action
+msgid "Sync from Siemens"
+msgstr "Sincronizar desde Siemens"
+
+#. module: product_brand_scraper
+#: model:ir.actions.server,name:product_brand_scraper.get_turck_image_url_action
+msgid "Sync from Turck"
+msgstr "Sincronizar desde Turck"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid ""
+"This action can only be used for products under the '%(brand)s' brand. "
+"Please make sure the product's parent category is '%(brand)s'."
+msgstr ""
+"Esta acción solo puede usarse para productos bajo la marca '%(brand)s'. "
+"Asegúrese de que la categoría padre del producto sea '%(brand)s'."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Turck product image not found."
+msgstr "No se encontró la imagen del producto Turck."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping Allen Bradley product."
+msgstr "Ocurrió un error inesperado al extraer el producto de Allen Bradley."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid ""
+"Unexpected error occurred while scraping BANNER ENGINEERING product: %s"
+msgstr ""
+"Ocurrió un error inesperado al extraer el producto de BANNER ENGINEERING: %s"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping Balluff product."
+msgstr "Ocurrió un error inesperado al extraer el producto de Balluff."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping IFM product."
+msgstr "Ocurrió un error inesperado al extraer el producto de IFM."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping Mitsubishi product."
+msgstr "Ocurrió un error inesperado al extraer el producto de Mitsubishi."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping PILZ product."
+msgstr "Ocurrió un error inesperado al extraer el producto de PILZ."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping SICK product."
+msgstr "Ocurrió un error inesperado al extraer el producto de SICK."
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping Siemens product: %s"
+msgstr "Ocurrió un error inesperado al extraer el producto de Siemens: %s"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Unexpected error occurred while scraping TURCK product: %s"
+msgstr "Ocurrió un error inesperado al extraer el producto de TURCK: %s"
+
+#. module: product_brand_scraper
+#. odoo-python
+#: code:addons/product_brand_scraper/models/product_template.py:0
+msgid "Updated"
+msgstr "Actualizado"

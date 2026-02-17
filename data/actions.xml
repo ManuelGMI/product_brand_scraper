@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="get_simens_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from Siemens</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = records.get_image_from_siemens_mall()
+        </field>
+    </record>
+
+    <record id="get_pilz_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from Pilz</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = records.get_pilz_image_from_shop()</field>
+    </record>
+
+    <record id="get_balluf_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from Balluff</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_balluf_data_from_shop()</field>
+    </record>
+
+    <record id="get_ifm_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from IFM</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_ifm_data_from_shop()</field>
+    </record>
+
+    <record id="get_ab_data_action" model="ir.actions.server">
+        <field name="name">Sync from Allen Bradley</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_ab_data_from_shop()</field>
+    </record>
+
+    <record id="get_mitsubishi_data_action" model="ir.actions.server">
+        <field name="name">Sync from Mitsubishi</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_mitsubishi_data_from_shop()
+        </field>
+    </record>
+
+    <record id="get_turck_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from Turck</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_turck_data_from_shop()</field>
+    </record>
+
+    <record id="get_sick_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from Sick</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_sick_data_from_shop()</field>
+    </record>
+
+    <record id="get_festo_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from Festo</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_festo_data_from_shop()</field>
+    </record>
+
+    <record id="get_banner_image_url_action" model="ir.actions.server">
+        <field name="name">Sync from Banner Engineering</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="groups_id" eval="[(4, ref('base.group_erp_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="state">code</field>
+        <field name="code">action = record.get_banner_data_from_shop()</field>
+    </record>
+
+</odoo>
